@@ -5,10 +5,12 @@ import Footer from './components/Footer';
 import Home from './pages/Home';
 import ChiSiamo from './pages/ChiSiamo';
 import CorsiViaggi from './pages/CorsiViaggi';
+import CorsoDettaglio from './pages/CorsoDettaglio';
 import AccademiaAyurveda from './pages/AccademiaAyurveda';
 import CorsoAyurvedaTradizionale from './pages/CorsoAyurvedaTradizionale';
 import HathaYoga from './pages/HathaYoga';
 import Milano from './pages/Milano';
+import BarlettaAccademia from './pages/BarlettaAccademia';
 import ReggioEmilia from './pages/locations/ReggioEmilia';
 import OperatoreOnline from './pages/OperatoreOnline';
 import FormazioneSwastya from './pages/FormazioneSwastya';
@@ -41,11 +43,13 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/chi-siamo" element={<ChiSiamo />} />
           <Route path="/corsi-viaggi" element={<CorsiViaggi />} />
+          <Route path="/corsi-viaggi/:slug" element={<CorsoDettaglio />} />
           <Route path="/corso-ayurveda-tradizionale" element={<CorsoAyurvedaTradizionale />} />
           <Route path="/hatha-yoga-nidra" element={<HathaYoga />} />
           <Route path="/accademia" element={<AccademiaAyurveda />} />
           <Route path="/milano" element={<Milano />} />
           <Route path="/reggio-emilia" element={<ReggioEmilia />} />
+          <Route path="/barletta" element={<BarlettaAccademia />} />
           <Route path="/operatore-online" element={<OperatoreOnline />} />
           <Route path="/formazione-swastya" element={<FormazioneSwastya />} />
           <Route path="/visite-terapie" element={<VisiteTerapie />} />

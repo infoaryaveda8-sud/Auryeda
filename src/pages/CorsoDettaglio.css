@@ -1,0 +1,105 @@
+.cd-facts-box {
+  margin-top: 0;
+}
+
+.cd-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.25rem 1.5rem;
+}
+
+.cd-fact strong {
+  display: block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #a4711b;
+  margin-bottom: 4px;
+}
+
+.cd-fact p {
+  margin: 0 !important;
+  font-weight: 600;
+  color: var(--text-main);
+  font-size: 1rem !important;
+  line-height: 1.5;
+}
+
+.cd-timeline {
+  list-style: none;
+  margin: 1.5rem 0;
+  padding: 0;
+  border-left: 2px solid #e8dfcf;
+}
+
+.cd-timeline-item {
+  position: relative;
+  padding: 0 0 1.5rem 1.75rem;
+}
+
+.cd-timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.cd-timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -7px;
+  top: 4px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--primary);
+  box-shadow: 0 0 0 3px #faf6ef;
+}
+
+.cd-timeline-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #a4711b;
+  background: #f7ecd6;
+  padding: 0.15rem 0.6rem;
+  border-radius: 4px;
+  margin-bottom: 0.4rem;
+}
+
+.cd-timeline-item h3 {
+  font-family: var(--font-heading);
+  color: var(--primary);
+  font-size: 1.1rem;
+  margin: 0 0 0.35rem;
+}
+
+.cd-timeline-item p {
+  margin: 0 !important;
+}
+
+.cd-note {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  background: #fff8e6;
+  border: 1px solid #f0dca8;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  color: #7a5a12;
+}
+
+.cd-note svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.cd-note p {
+  margin: 0 !important;
+}
+
+.cd-subheading {
+  font-family: var(--font-heading);
+  color: var(--primary);
+  font-size: 1.15rem;
+  margin: 0.5rem 0 0.75rem;
+}

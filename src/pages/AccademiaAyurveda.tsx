@@ -1,19 +1,18 @@
 ﻿import { useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { MapPin, ArrowRight, Award } from 'lucide-react';
 import './AccademiaAyurveda.css';
 
 // Import images
 import imgMilano from '../assets/europe-2436458_640-600x387.jpg';
 import imgReggioEmilia from '../assets/Depositphotos_177341686_ds-600x387.jpg';
-import imgRoma from '../assets/arco-della-pace-g56bfaaa6d_1920-600x387.jpg';
-import imgRimini from '../assets/rimini-3402314_640-600x387.jpg';
 import imgLogoArya from '../assets/logo-arya-bianco.jpg.jpeg';
+import imgBarletta from '../assets/aryaveda-lotus-logo.jpeg';
 
 const sedi = [
-  { id: 'milano', name: 'Milano', img: imgMilano, desc: 'La sede principale nel cuore della Lombardia.' },
-  { id: 'reggio', name: 'Reggio Emilia', img: imgReggioEmilia, desc: 'Il nostro polo formativo in Emilia-Romagna.' },
-  { id: 'roma', name: 'Roma', img: imgRoma, desc: 'L\'Ayurveda nella città eterna, capitale d\'Italia.' },
-  { id: 'rimini', name: 'Rimini', img: imgRimini, desc: 'Benessere e formazione sulla costa adriatica.' }
+  { id: 'milano', name: 'Milano', img: imgMilano, desc: 'La sede principale nel cuore della Lombardia.', link: '/milano' },
+  { id: 'reggio', name: 'Reggio Emilia', img: imgReggioEmilia, desc: 'Il nostro polo formativo in Emilia-Romagna.', link: '/reggio-emilia' },
+  { id: 'barletta', name: 'Barletta', img: imgBarletta, desc: 'Percorso accademico annuale di Operatore Tecnico del Benessere Ayurvedico.', link: '/barletta' }
 ];
 
 const AccademiaAyurveda = () => {
@@ -69,9 +68,9 @@ const AccademiaAyurveda = () => {
                 </div>
                 <h3>{sede.name}</h3>
                 <p>{sede.desc}</p>
-                <button className="acc-card-btn">
+                <Link to={sede.link} className="acc-card-btn">
                   Scopri di più <ArrowRight size={16} />
-                </button>
+                </Link>
               </div>
             </div>
           ))}
@@ -93,7 +92,7 @@ const AccademiaAyurveda = () => {
             <p>
               Un percorso su misura per professionisti e appassionati che desiderano un approfondimento personalizzato (one-to-one) o in piccoli gruppi. I nostri Maestri ti seguiranno passo dopo passo nel tuo viaggio verso l'eccellenza ayurvedica.
             </p>
-            <button className="btn btn-primary acc-pro-btn">Richiedi Informazioni</button>
+            <Link to="/contact" className="btn btn-primary acc-pro-btn">Richiedi Informazioni</Link>
           </div>
         </div>
       </section>
