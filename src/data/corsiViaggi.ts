@@ -496,20 +496,9 @@ export const eventiData: Evento[] = [
     category: 'Corsi',
     location: 'Centro Arya Veda',
     img: imgMichelangelo,
-    date: 'Stagione 2026/27',
-    desc: 'Disciplina e salute in perfetta sintonia. Pratica zen marziale per l\'energia vitale.',
-    detail: {
-      subtitle: 'Disciplina e salute in perfetta sintonia: pratica zen marziale per l\'energia vitale.',
-      intro: [
-        'Il Qi-Gong è un\'antica disciplina che unisce movimento, respiro e concentrazione per coltivare l\'energia vitale. I corsi si svolgono presso il Centro Arya Veda per tutta la stagione 2026/2027. Contattaci per conoscere giorni, orari e modalità di iscrizione.'
-      ],
-      facts: [
-        { label: 'Stagione', value: '2026 / 2027' },
-        { label: 'Sede', value: 'Centro Arya Veda, Milano' }
-      ],
-      sections: [],
-      contact: defaultContact
-    }
+    date: 'Lunedì · Venerdì',
+    desc: 'Qigong con il docente Michelangelo Vicenti: movimento lento, respiro consapevole ed energia vitale. Adatto a tutti.',
+    route: '/corsi-viaggi/corsi-qi-gong'
   },
   {
     id: 9,

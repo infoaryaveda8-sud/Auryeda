@@ -6,8 +6,6 @@ import { ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react';
 import heroBannerWhatsApp from '../assets/WhatsApp Image 2026-10-27 at 1.03.49 PM.jpeg';
 import heroBannerTreatments from '../assets/ayurveda-hero-bg.jpg';
 import heroBannerShirodhara from '../assets/ayurveda-hero-therapy.jpg';
-import heroBannerOpenDay from '../assets/Open Day website.jpg.jpeg';
-import heroBannerOpenDayWide from '../assets/open-day-banner-wide.jpg';
 
 import './Hero.css';
 
@@ -29,19 +27,6 @@ interface SlideData {
 }
 
 const slides: SlideData[] = [
-  {
-    id: 0,
-    image: heroBannerOpenDay,
-    wideImage: heroBannerOpenDayWide,
-    subtitle: 'Open Day',
-    title: "Open Day - Vieni a scoprire il mondo dell'Ayurveda",
-    desc: 'Domenica 22 Novembre, dalle ore 9:00 - Via Teocrito 50, Milano (MM1)',
-    primaryBtnText: 'Prenota il tuo posto',
-    primaryBtnLink: '/contact',
-    secondaryBtnText: '',
-    secondaryBtnLink: '',
-    isPoster: true
-  },
   {
     id: 1,
     image: heroBannerWhatsApp,
