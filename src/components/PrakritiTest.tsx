@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const PrakritiTest: React.FC = () => {
   return (
@@ -20,7 +21,9 @@ const PrakritiTest: React.FC = () => {
         <p style={{ fontSize: '1.2rem', marginBottom: '2.5rem', opacity: 0.95, lineHeight: 1.6 }}>
           Calcola gratuitamente la tua costituzione ayurvedica e scopri di più sul tuo benessere personale.
         </p>
-        <button className="btn" style={{ 
+        <Link to="/prakriti-test" className="btn" style={{ 
+          display: 'inline-block',
+          textDecoration: 'none',
           backgroundColor: '#fff', 
           color: 'var(--primary)', 
           padding: '1rem 3rem', 
@@ -32,11 +35,11 @@ const PrakritiTest: React.FC = () => {
           border: 'none',
           cursor: 'pointer'
         }}
-        onMouseOver={(e) => { e.currentTarget.style.transform = 'translateY(-3px)'; e.currentTarget.style.boxShadow = '0 15px 25px rgba(0,0,0,0.2)'; }}
-        onMouseOut={(e) => { e.currentTarget.style.transform = 'translateY(0)'; e.currentTarget.style.boxShadow = '0 10px 20px rgba(0,0,0,0.15)'; }}
+        onMouseOver={(e: React.MouseEvent<HTMLAnchorElement>) => { e.currentTarget.style.transform = 'translateY(-3px)'; e.currentTarget.style.boxShadow = '0 15px 25px rgba(0,0,0,0.2)'; }}
+        onMouseOut={(e: React.MouseEvent<HTMLAnchorElement>) => { e.currentTarget.style.transform = 'translateY(0)'; e.currentTarget.style.boxShadow = '0 10px 20px rgba(0,0,0,0.15)'; }}
         >
           Inizia il Test Ora
-        </button>
+        </Link>
       </div>
     </section>
   );

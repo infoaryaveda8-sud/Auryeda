@@ -5,7 +5,7 @@ import './Milano.css';
 import schemaImg from '../assets/SCHEMA-TRIENNALE-AYURVEDA.jpg';
 
 const calendarioPrana = {
-  title: "PERCORSO 1° ANNO 2027 – NUOVO PERCORSO PRANA x Milano",
+  title: "PERCORSO 1° ANNO 2027 – PRANA x Milano and Reggio Emilia",
   subtitle: "Calendario e Programma degli Incontri",
   items: [
     { date: "06-07 FEB 2027", desc: "Introduzione Ayurveda – Snehana 1" },
@@ -16,8 +16,8 @@ const calendarioPrana = {
     { date: "10-11 LUG 2027", desc: "VPK finish" },
     { date: "25-26 SET 2027", desc: "Autunno – Panchakarma" },
     { date: "23-24 OTT 2027", desc: "Riflessologia 1" },
-    { date: "20-21 NOV 2027", desc: "MURI 1" },
-    { date: "04-05 DIC 2027", desc: "Marma 1" }
+    { date: "20-21 NOV 2027", desc: "Marma 1" },
+    { date: "04-05 DIC 2027", desc: "Marma 1 – Misure" }
   ]
 };
 

@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import vaidyaImg from '../assets/images-14.jpeg';
 
 const ServicesCards: React.FC = () => {
@@ -15,7 +16,7 @@ const ServicesCards: React.FC = () => {
 
         <div className="services-grid">
           {/* Card 1 */}
-          <div className="service-card">
+          <Link to="/corsi-intensivi-milano" className="service-card" style={{ display: 'block', textDecoration: 'none', color: 'inherit' }}>
             <div className="service-img-wrapper">
               <span className="service-badge">Massaggio</span>
               <img 
@@ -29,11 +30,12 @@ const ServicesCards: React.FC = () => {
               <p className="service-desc">
                 Un corso dinamico e altamente pratico, studiato per padroneggiare le tecniche fondamentali dell'Ayurveda in breve tempo senza rinunciare alla qualità.
               </p>
+              <span className="service-link">Calendario Corsi Intensivi 2027 →</span>
             </div>
-          </div>
+          </Link>
 
           {/* Card 2 */}
-          <div className="service-card">
+          <Link to="/accademia" className="service-card" style={{ display: 'block', textDecoration: 'none', color: 'inherit' }}>
             <div className="service-img-wrapper">
               <span className="service-badge">Accademia</span>
               <img 
@@ -47,11 +49,12 @@ const ServicesCards: React.FC = () => {
               <p className="service-desc">
                 Percorso completo di Ayurveda, teoria, filosofia e medicina, basato su due anni con rilascio di attestazione professionale. Presso sedi Arya Veda.
               </p>
+              <span className="service-link">Scopri l'Accademia →</span>
             </div>
-          </div>
+          </Link>
 
           {/* Card 3 */}
-          <div className="service-card">
+          <Link to="/consulenza-ayurvedica" className="service-card" style={{ display: 'block', textDecoration: 'none', color: 'inherit' }}>
             <div className="service-img-wrapper">
               <span className="service-badge">Salute & Benessere</span>
               <img 
@@ -66,8 +69,9 @@ const ServicesCards: React.FC = () => {
               <p className="service-desc">
                 Trattamenti benessere con operatori certificati e consulti personalizzati dal Dr. Bhardwaj, Vaidya della tradizione Ayurveda indiana.
               </p>
+              <span className="service-link">Calendario Consulenze →</span>
             </div>
-          </div>
+          </Link>
         </div>
       </div>
     </section>

@@ -103,7 +103,6 @@ const ChiSiamo = () => {
               <p>Fondata con la missione di diffondere la millenaria saggezza dell'Ayurveda in Italia, L'Associazione Culturale <strong>Aryaveda A.C.</strong> è oggi un punto di riferimento per chi cerca una formazione autentica e di alta qualità nel campo delle discipline olistiche.</p>
               <p>Il nostro approccio unisce L'antica conoscenza vedica con le esigenze della vita moderna, offrendo percorsi che non sono solo professionalizzanti, ma anche veri e propri viaggi di trasformazione personale.</p>
               <p><strong>Aryaveda</strong>, scuola di massaggio ayurvedico con sede a Milano, si distingue per la qualità degli insegnanti e per la profondità dei programmi didattici che coprono dall'Abhyanga classico alle tecniche diagnostiche del Nadi Pariksha.</p>
-              <a href="https://corsimassaggiomilano.it/corso-ayurveda-tradizionale-a-livelli-con-attestato-2027-28/" target="_blank" rel="noopener noreferrer" className="cs-cta-link">Scopri i nostri corsi <span className="cs-arrow">→</span></a>
             </div>
             <div className="cs-mission-visual reveal reveal-right">
               <div className="cs-mission-imgs">

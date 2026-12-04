@@ -9,6 +9,8 @@ import CorsoDettaglio from './pages/CorsoDettaglio';
 import AccademiaAyurveda from './pages/AccademiaAyurveda';
 import CorsoAyurvedaTradizionale from './pages/CorsoAyurvedaTradizionale';
 import HathaYoga from './pages/HathaYoga';
+import CorsiIntensivi from './pages/CorsiIntensivi';
+import ConsulenzaAyurvedica from './pages/ConsulenzaAyurvedica';
 import QiGong from './pages/QiGong';
 import Milano from './pages/Milano';
 import BarlettaAccademia from './pages/BarlettaAccademia';
@@ -48,6 +50,8 @@ function App() {
           <Route path="/corsi-viaggi/:slug" element={<CorsoDettaglio />} />
           <Route path="/corso-ayurveda-tradizionale" element={<CorsoAyurvedaTradizionale />} />
           <Route path="/hatha-yoga-nidra" element={<HathaYoga />} />
+          <Route path="/corsi-intensivi-milano" element={<CorsiIntensivi />} />
+          <Route path="/consulenza-ayurvedica" element={<ConsulenzaAyurvedica />} />
           <Route path="/accademia" element={<AccademiaAyurveda />} />
           <Route path="/milano" element={<Milano />} />
           <Route path="/reggio-emilia" element={<ReggioEmilia />} />

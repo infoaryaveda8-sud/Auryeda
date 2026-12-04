@@ -8,6 +8,12 @@ import imgYoga from '../assets/mahakal-hatha-yoga.jpeg';
 import imgMichelangelo from '../assets/image-27-01-22-18-28-e1645054300407.jpg';
 import imgPanchakarma from '../assets/D94AD18B-8C1A-4947-B001-406B9FD9C691-600x387.jpg';
 import imgCertificates from '../assets/IMG_1911.jpg';
+import imgErboristeria from '../assets/erboristeria-laboratorio.jpeg';
+import imgErboristeriaPreparati from '../assets/erboristeria-preparati.jpeg';
+import imgErboristeriaCorso from '../assets/erboristeria-corso.jpeg';
+import imgCucinaLezione from '../assets/cucina-ayurveda-lezione.jpeg';
+import imgCucinaChapati from '../assets/cucina-ayurveda-chapati.jpeg';
+import imgCucinaPiatto from '../assets/cucina-ayurveda-piatto.jpeg';
 import pdfPanchakarma from '../assets/Panchakarma_Detox_Cascina San Carlo_Offerta.pdf';
 
 export interface DettaglioDay {
@@ -41,6 +47,8 @@ export interface Dettaglio {
   note?: string;
   contact: { phone: string; phoneLabel: string; whatsapp?: string; email?: string; extraPhone?: string; extraPhoneLabel?: string };
   pdf?: string;
+  /** Extra photos shown at the bottom of the detail page. */
+  gallery?: string[];
 }
 
 export interface Evento {
@@ -672,6 +680,341 @@ export const eventiData: Evento[] = [
       ],
       contact: defaultContact,
       pdf: '/docs/Traditional-Ayurveda-Class-in-Milan.pdf'
+    }
+  },
+  {
+    id: 11,
+    slug: 'corso-erboristeria-fitoterapia',
+    title: 'Corso di Erboristeria e Fitoterapia',
+    category: 'Corsi',
+    location: 'Milano, Italia',
+    img: imgErboristeria,
+    date: '5-6 Dicembre 2026',
+    desc: 'Corso base di erboristeria e fitoterapia con laboratorio di autoproduzione, utile e pratico.',
+    detail: {
+      pageTitle: 'Nuovo Corso di Erboristeria e Fitoterapia',
+      subtitle: 'CORSO DI ERBORISTERIA E FITOTERAPIA DI BASE CON LABORATORIO DI AUTOPRODUZIONE A MILANO',
+      intro: [
+        'Si terrà nella nostra sede di Milano, sita in via Teocrito 50, zona MM1 Gorla, il corso base di erboristeria, utile e pratico.',
+        'Tratteremo sia i principi base delle pratiche erboristiche come raccolta, essiccazione, conservazione, come fare infuso, tisana, decotto, cataplasmi, macerati… ma anche dei concetti che stanno alla base di questo sistema curativo antico quanto l’uomo.'
+      ],
+      facts: [
+        { label: 'Date', value: 'Sabato 5 e domenica 6 dicembre 2026' },
+        { label: 'Orari', value: 'Dalle 10 del sabato fino alle 17 della domenica' },
+        { label: 'Sede', value: 'Via Teocrito 50, Milano (MM1 Gorla)' },
+        { label: 'Quota', value: '180 € (+ 25 € tesseramento annuale per i non soci)' }
+      ],
+      sections: [
+        {
+          title: 'Programma del weekend 5-6 dicembre 2026',
+          subtitle: 'Parte teorica',
+          list: [
+            'Carrellata delle tappe principali della storia dell’erboristeria, dalle origini ai giorni nostri.',
+            'Segnature & simboli.',
+            'Conoscenza analogica, conoscenza empirica, conoscenza energetica e conoscenza scientifica delle piante.',
+            'Cosa sono i principi attivi e il fito complesso.',
+            'Cosa differenzia una pianta da un farmaco di sintesi.',
+            'Come e quando raccogliere le piante utili; come trattarle per mondarle ed essiccarle; come conservarle; come trasformarle.',
+            'Trattazione dei principali rimedi per mantenere la salute e curare gli squilibri più comuni della vita di ogni giorno partendo dalle erbe che normalmente usiamo in cucina.'
+          ]
+        },
+        {
+          subtitle: 'Parte di laboratorio',
+          paragraphs: ['Faremo semplici preparazioni che resteranno ai partecipanti:'],
+          list: [
+            'Le estrazioni in acqua come infuso, decotto, tisana e macerato',
+            'Le estrazioni in vino e in aceto',
+            'Le estrazioni in olio: gli oleoliti',
+            'Le estrazioni in alcool: tinture e tinture madri, gli oli essenziali e le acque aromatiche'
+          ]
+        },
+        {
+          title: 'Info & dettagli',
+          list: [
+            'Questo incontro dura 2 giorni, dalle 10 del sabato fino alle 17 della domenica.',
+            'Data programmata: sabato 5 dicembre e domenica 6 dicembre 2026.',
+            'Quota di iscrizione: 180 € (+ 25 € tesseramento annuale per i non soci).',
+            'Rilascio del certificato di Erboristeria e Autoproduzione di 1° livello, monte ore 14 ore.',
+            'Rilascio di dispensa ed eventuale proiezione ppt.',
+            'Creazione di gruppo di scambio WhatsApp per consigli ed eventi futuri.',
+            'Si consiglia di presentarsi con abiti comodi (c’è spogliatoio), carta e penna.'
+          ],
+          highlight: 'CORSO APERTO A TUTTI / POSTI LIMITATI'
+        },
+        {
+          title: 'La docente',
+          paragraphs: [
+            'Dott.ssa Sadbhawna Bhardwaj, conosciuta in Italia con l’affettuoso e storico nome di “Minù”, Vaidya, medico ayurvedico della tradizione indiana e Docente internazionale di medicina Ayurveda, Erboristeria, Naturopatia e Counseling Olistico.'
+          ]
+        }
+      ],
+      note: 'MODALITÀ: per prenotazioni ed iscrizioni contattate ARYA VEDA Ass. Cult. – 3405865469 (Bharat) / infoaryaveda8@gmail.com. È richiesta caparra di 70 € non restituibile in caso di rinuncia da parte del partecipante, il resto è possibile saldarlo al momento in sede tramite rimessa diretta o bonifico.',
+      contact: { phone: '+393405865469', phoneLabel: '340 586 5469 (Bharat)', whatsapp: '393405865469', email: 'infoaryaveda8@gmail.com' },
+      gallery: [imgErboristeriaPreparati, imgErboristeriaCorso]
+    }
+  },
+  {
+    id: 12,
+    slug: 'atelier-cucina-ayurvedica',
+    title: 'Cucina Ayurveda',
+    category: 'Corsi',
+    location: 'Milano, Italia',
+    img: imgCucinaLezione,
+    date: '24-25 Aprile 2027',
+    desc: 'Atelier di cucina ayurvedica: spezie, ghee, i sei rasa e un menu completo preparato insieme.',
+    detail: {
+      pageTitle: 'Atelier Cucina Ayurvedica',
+      subtitle: 'La cucina Ayurveda è a base di riso, legumi e verdure, ma la vera ricchezza sta nelle spezie.',
+      intro: [],
+      facts: [
+        { label: 'Date', value: '24-25 Aprile 2027' },
+        { label: 'Sede', value: 'Via Teocrito 50, Milano' }
+      ],
+      sections: [
+        {
+          title: 'Mantra prima dei pasti',
+          paragraphs: [
+            'OM ANNAM BRAHMA, RASO VISHNU, PAKTO DEVO MAHESHVARAH, EVAM JNATVA TU YO BHUNKTE, ANNA DOSHO NA LIPYATE. OM SHANTI SHANTI SHANTI OM'
+          ],
+          list: [
+            'Annam Brahma: il cibo (la materia solida) è Brahma (il Creatore).',
+            'Raso Vishnu: il gusto (il succo, l\'essenza vitale e i liquidi) è Vishnu (il Preservatore).',
+            'Pakto Devo Maheshvarah: l\'energia della digestione (la trasformazione) è il Divino Maheshvara (Shiva, il Distruttore/Trasformatore).',
+            'Evam Jnatva Tu Yo Bhunkte: colui che mangia conoscendo e realizzando questa verità (che l\'intero processo del cibo è divino),',
+            'Anna Dosho Na Lipyate: non viene contaminato dalle impurità (dosha) o dagli effetti negativi del cibo.',
+            'Om Shanti Shanti Shanti Om: pace nel corpo, pace nella mente, pace nello spirito (o pace per sé, per gli altri e per l\'universo).'
+          ]
+        },
+        {
+          title: 'Menu',
+          list: [
+            'Preparazione di ghee (burro chiarificato)',
+            'Insalata con carote e uvetta',
+            'Curry di spinaci e patate (40 min.)',
+            'Zucca speziata e dal chana (45 min. + una notte di ammollo)',
+            'Riso basmati all’indiana (15-20 min.)',
+            'Chapati o roti',
+            'Apple crumble',
+            'Tisana / bevanda ayurvedica'
+          ]
+        },
+        {
+          title: 'La cucina Ayurveda',
+          paragraphs: [
+            'La cucina Ayurveda è a base di riso, legumi e verdure, ma la vera ricchezza sta nelle spezie. Gli aromi, infatti, non sono mai accostati a caso, ma secondo le loro proprietà particolari: digestive, tonificanti, disinfettanti, terapeutiche.',
+            'L\'Ayurveda insegna che ogni individuo ha il potere di guarire se stesso. In questo modo offre a tutti la possibilità di recuperare la salute attraverso la comprensione del proprio corpo e delle sue esigenze.',
+            'Secondo l\'Ayurveda, affinché l\'individuo sia in grado di mantenersi in buona salute, sono fondamentali l\'osservazione di una dieta equilibrata e di una stabile e salutare routine. È importante anche la pratica di discipline tradizionali come lo yoga e gli esercizi respiratori, ed una comprensione di quelle pratiche spirituali che possono creare armonia e felicità.',
+            'L’alimentazione dovrebbe essere impostata in modo che sia adatta alla costituzione individuale. Se si comprende la costituzione e la sua relazione con le quantità dei vari cibi, allora è possibile selezionare una dieta adeguata. Si deve prendere in considerazione il gusto del cibo (dolce, aspro, salato, piccante, amaro o astringente) ed anche se è pesante o leggero, se produce caldo o freddo, se è oleoso o secco, liquido o solido. Nella scelta della dieta devono essere considerate anche le stagioni dell\'anno.',
+            'È il cibo che nutre il corpo, la mente e la coscienza ed è perciò molto importante il modo in cui si mangia. Secondo la tradizione, quando si è a tavola, si dovrebbe sedere eretti ed evitare distrazioni come la televisione, la conversazione o la lettura. Focalizzate la vostra mente sul gusto del cibo e siatene consapevoli. Masticate con amore e compassione e sperimenterete chiaramente i sapori.',
+            'Il sapore non è originato dal cibo, ma è originato dall\'esperienza di colui che mangia.',
+            'Agni è il fuoco della digestione, sono gli enzimi digestivi. Se il vostro Agni è danneggiato, non gusterete il cibo adeguatamente perché il gusto del cibo dipende da Agni. Le spezie aiutano ad eccitare Agni, oltre che a purificare il corpo e ad arricchire il gusto dei cibi.',
+            'Anche la quantità di cibo che s\'ingerisce in un solo pasto è importante. Un terzo dello stomaco dovrebbe essere riempito con cibo, un terzo con acqua e un terzo vuoto. Mangiare troppo provoca anche la formazione di ulteriori tossine nell\'apparato digerente ed il cibo diventa un veleno che il corpo deve eliminare con lo sforzo.',
+            'Si dovrebbe mangiare e bere con disciplina e regolarità, poiché mangiare è meditazione. Mangiare in questo modo nutrirà il vostro corpo, la mente e la vostra coscienza aumentando anche la vostra longevità.',
+            'L\'acqua riveste un ruolo importante nel mantenere l\'equilibrio dell\'organismo. L\'acqua può essere assunta sotto forma di succhi di frutta, sebbene non dovrebbero essere bevuti durante i pasti; l\'acqua è invece necessaria.',
+            'Una dieta bilanciata, nella tradizione Ayurveda, non si esprime in termini di grassi, carboidrati, proteine, calorie, vitamine o minerali, bensì tessuti del corpo, livelli idrici e salini, Rasa o gusti e qualità dei cibi, Dosha o energia vitale, Guna o proprietà dei cibi e Sadhana (meditazione), ovvero l\'attitudine all\'assimilazione da parte del corpo.'
+          ]
+        },
+        {
+          title: 'I sei rasa',
+          paragraphs: [
+            'I sei rasa contengono tutti i 5 elementi, ma alcuni sono presenti in quantità superiore (gusto – elementi – qualità – equilibra – eccesso aggrava):'
+          ],
+          list: [
+            'Madhura, dolce – acqua e terra – pesante, umido, fresco – equilibra Vata e Pitta – aggrava Kapha',
+            'Amla, acido – terra e fuoco – caldo, umido, pesante – equilibra Vata – aggrava Pitta e Kapha',
+            'Lavana, salato – acqua e fuoco – pesante, umido, caldo – equilibra Vata – aggrava Pitta e Kapha',
+            'Katu, piccante – fuoco e aria – caldo, leggero, secco – equilibra Kapha – aggrava Pitta e Vata',
+            'Tikta, amaro – aria e spazio – freddo, leggero, secco – equilibra Kapha e Pitta – aggrava Vata',
+            'Kasaya, astringente – terra e aria – fresco, leggero, secco – equilibra Pitta e Kapha – aggrava Vata'
+          ]
+        },
+        {
+          title: 'Effetto sui dosha',
+          paragraphs: [
+            'L’aumento o lo squilibrio di un dosha può essere causato dall\'uso eccessivo di un sapore, ma se nella dieta si includono dei sapori che contrastano questa azione, esso non causerà l\'aggravamento del dosha. Per esempio, il sapore acido aumenta pitta, ma se si mescola il sapore amaro che invece allevia pitta, non ci sarà alcun aumento di pitta dosha, che rimarrà equilibrato. Da qui l\'importanza di una giusta mescolanza dei sapori.'
+          ],
+          list: [
+            'Vata: aumentato o squilibrato dai sapori piccante, amaro e astringente; diminuito o equilibrato dai sapori dolce, acido e salato.',
+            'Pitta: aumentato o squilibrato dai sapori piccante, acido e salato; diminuito o equilibrato dai sapori dolce, amaro e astringente.',
+            'Kapha: aumentato o squilibrato dai sapori dolce, acido e salato; diminuito o equilibrato dai sapori piccante, amaro e astringente.'
+          ]
+        },
+        {
+          title: 'Ghee',
+          paragraphs: [
+            'Il ghee (burro chiarificato) è uno degli ingredienti essenziali della cucina indiana, più pratico e versatile del burro in quanto resiste a temperature più alte, si conserva anche a temperatura ambiente ed è più digeribile; anche gli yogi insistono sugli effetti benefici di questo alimento. Si ricorda comunque che si tratta di un alimento ricco di grassi saturi e in quanto tale va consumato con parsimonia.',
+            'Nella mitologia Indù, Prajapati, signore di tutte le creature, ha prima creato il ghee sfregando le mani l\'una contro l\'altra, poi ha dato origine alla sua progenie gettandolo nel fuoco; nelle cerimonie vediche il ghee viene versato nel fuoco come atto simbolico per rivivere la creazione.',
+            'Preparare il ghee è molto semplice: disporre una quantità a piacere di burro in una padella a fondo spesso; sciogliere a fuoco molto basso, cuocere per circa un\'ora (massimo un\'ora e mezza) portando lentamente ad ebollizione e schiumando finché non risulti chiaro e limpido. Lasciare raffreddare, indi filtrare il liquido attraverso una mussola od un colino dalle maglie finissime: conservare in un vasetto di vetro in luogo fresco (o in frigorifero) ed al riparo dalla luce. Il sapore è quasi dolce e decisamente diverso dal burro.'
+          ]
+        },
+        {
+          title: 'Curry e spezie',
+          paragraphs: [
+            'I curry sono delle combinazioni ben miscelate di spezie aggiunte ai cibi per aiutare la digestione e per tonificare il corpo. Essi possono essere costituiti da 3-4 spezie o pure da 12 e più.'
+          ],
+          list: [
+            'Il seme di senape: è pungente, dolcemente diuretico, cosa che lo rende utile per Kapha. Il suo calore stimola agni e tutta la digestione nel suo complesso. Il seme di senape si rivela utile per espellere i gas intestinali. In Ayurveda si usa per curare la gotta, l’artrite e stati febbrili. Deve essere usato in dosi piccole per le persone tipo Pitta.',
+            'I semi di cumino: sono un eccellente tonificatore dell’apparato digerente, aiutano anche ad eliminare le tossine. Il cumino può diminuire leggermente il mal di pancia, aiutare nei casi di nausea e diarrea. Va bene per tutti e tre i dosha.',
+            'La curcuma: è pungente, leggermente amara e astringente. È un purificatore del sangue e un antinfiammatorio. La curcuma stimola la digestione delle proteine e previene la formazione di tossine. È indicata per alleviare flatulenze ed infiammazioni. È curativa per il fegato. Si usa nella preparazione del curry, al quale dona il suo brillante colore. Va bene per tutti e tre i dosha.',
+            'Il coriandolo: è una delle spezie più antiche, utilizzata sin dal 5000 a.C. Dissipa i gas intestinali e tonifica il tratto digerente. Di gusto dolce, astringente, pungente eppure rinfrescante, è una tra le migliori spezie per calmare Pitta. Va bene anche per Vata e Kapha.',
+            'Lo zenzero: è caldo, pungente e stimola sia la digestione che la circolazione. La radice fresca è meglio usarla per Vata, mentre la polvere secca per Kapha. Lo zenzero secco disperde i gas intestinali, specialmente quando viene usato con il peperoncino. Lo zenzero fresco è diuretico ed è utile per tosse e raffreddori. Lo zenzero stimola l’appetito e calma le indigestioni. Un eccessivo uso può aggravare Pitta. Non è consigliabile a persone con malattie cardiache croniche.',
+            'Il finocchio: ha il gusto dolce e pungente, rinfrescante. I suoi oli essenziali stimolano la digestione e calmano tutti e tre i dosha. È diuretico. In cucina viene utilizzato con attenzione, poiché il suo sapore può predominare in un piatto. Viene spesso usato dopo i pasti per la digestione e come rinfrescante per la bocca.',
+            'Il pepe nero: offre il suo calore ed il suo gusto pungente ai piatti, accendendo Agni (il fuoco digestivo), prezioso per stimolare l’appetito e ridurre i gas. Il pepe nero calma Vata e Kapha e aggrava Pitta (va usato in piccole dosi). Il pepe nero è ricco di cromo, sostanza utile per prevenire e per alleviare il diabete in età adulta.',
+            'L’assafetida: è pungente e di forte odore; dovrebbe essere cucinata prima di essere consumata. L’assafetida facilita notevolmente la digestione calmando gas e gonfiore. In particolar modo è indicata per equilibrare Vata. Va bene anche per Pitta e Kapha.'
+          ]
+        },
+        {
+          title: 'Tabella psico-attitudinale per la determinazione della prakriti',
+          list: [
+            'Corporatura – Vata: Snella, statura alta o molto bassa · Pitta: Corporatura media e altezza normale · Kapha: Robusta, altezza variabile',
+            'Peso – Vata: Facile a perderlo, difficile acquistarlo · Pitta: Facile a perderlo e facile ad acquistarlo · Kapha: Difficoltà a perderlo, facile ad acquistarlo',
+            'Occhi – Vata: Piccoli, statici · Pitta: Acuti, penetranti · Kapha: Grandi e affascinanti',
+            'Colore degli occhi – Vata: Grigio, azzurro oppure molto scuri ma uniformi · Pitta: Nocciola, verdi o viola · Kapha: Castano scuro o blu elettrico',
+            'Sopracciglia – Vata: Sottili · Pitta: Medie · Kapha: Folte e grandi',
+            'Capelli – Vata: Secchi, ruvidi con tendenza ai nodi, spesso biondi · Pitta: Radi, precocemente grigi, tendenza alla calvizie, spesso dritti · Kapha: Folti e tendenti ad essere grassi',
+            'Pelle – Vata: Secca, ruvida, tendente a screpolarsi e ad abbronzarsi molto · Pitta: Un po’ grassa, morbida, presenza di nei, tendenza a scottarsi al sole · Kapha: Bianca, liscia, morbida, tendente ad abbronzarsi facilmente',
+            'Carnagione – Vata: Scura · Pitta: Chiara · Kapha: Colore intermedio',
+            'Denti – Vata: Storti, irregolari, tendenza alle carie · Pitta: Giallastri con problemi alle gengive · Kapha: Grandi e bianchi',
+            'Naso – Vata: Piccolo e ricurvo · Pitta: Medio · Kapha: Largo e lungo',
+            'Labbra – Vata: Sottili, un po’ scure · Pitta: Medie e rosee · Kapha: Carnose e lisce',
+            'Unghie – Vata: Fragili con tendenza a spezzarsi · Pitta: Flessibili · Kapha: Molto dure e resistenti',
+            'Mani – Vata: Piccole e fresche · Pitta: Medie e di solito calde · Kapha: Grandi e fredde',
+            'Piedi – Vata: Piccoli e ruvidi · Pitta: Medi e morbidi · Kapha: Grandi e solidi',
+            'Evacuazione – Vata: Tendente alla stitichezza · Pitta: Regolare, con tendenza alla diarrea · Kapha: Regolare, tendente al lento',
+            'Urina – Vata: Chiara e scarsa · Pitta: Gialla e di quantità moderata · Kapha: Molto chiara e abbondante',
+            'Sudorazione – Vata: Scarsa e inodore · Pitta: Abbondante e maleodorante · Kapha: Moderata senza particolare odore',
+            'Appetito – Vata: Piccoli pasti, ma irregolare negli orari · Pitta: Vivace, assunzione abbondante di cibo · Kapha: Regolare con facilità a tollerare i digiuni',
+            'Gusto – Vata: Dolce, salato e oleoso · Pitta: Dolce, caldo e leggero · Kapha: Secco, dolce, speziato',
+            'Sonno – Vata: Leggero, molto irregolare · Pitta: Tranquillo · Kapha: Pesante e duraturo',
+            'Memoria – Vata: Molto scarsa · Pitta: Normale · Kapha: Buona',
+            'Loquela – Vata: Chiacchierone · Pitta: Parla con cognizione di causa · Kapha: Cauto',
+            'Parlando… – Vata: Buon ascoltatore, vuole sapere per convincersi · Pitta: Molto diretto in discorsi e domande · Kapha: Già informato e di poche parole, vuole toccare con mano',
+            'Reazione allo stress – Vata: Paura, ansia e agitazione; irrequieti, spesso soffrono di onicofagia · Pitta: Collera, invidia, irritabile ed aggressivo, geloso · Kapha: Pertinacia, calma e accondiscendenza, tendente alla pigrizia',
+            'Sogni – Vata: Sogna spesso, ma raramente ricorda · Pitta: Sogna spesso e ricorda bene i sogni · Kapha: Ricorda i sogni solo se particolari, sogna poco',
+            'Psicologia del cliente – Vata: Elemento uditivo · Pitta: Elemento visivo · Kapha: Elemento di tatto',
+            'Rapporto col denaro – Vata: Non attaccamento ai beni materiali, il denaro è fatto per essere speso · Pitta: Spende con moderazione · Kapha: Parsimonioso e tendente quindi al risparmio',
+            'Clima – Vata: Odia i climi ventosi e freddi · Pitta: Odia i climi caldi e soleggiati · Kapha: Odia i climi freddi e umidi',
+            'Tendenza mentale – Vata: Insicurezza, si pone domande su ogni cosa · Pitta: Tendenza al giudizio · Kapha: Tendenza alla razionalità e alla logica',
+            'Voce – Vata: Voce bassa, rotta o vibrante, non profonda e non risonante · Pitta: Chiara, ferma, decisa, cattura attenzione · Kapha: Armoniosa, profonda, forte, melodiosa',
+            'Colori preferiti – Vata: Verde e colori tenui (che ricordano la natura) · Pitta: Blu per pacificare questo fuoco · Kapha: Rosso / arancio',
+            'Temperatura dell’olio – Vata: Caldo · Pitta: Ambiente · Kapha: Tiepido',
+            'Temperatura sala – Vata: Caldo · Pitta: Normale · Kapha: Tiepido',
+            'Gestione sala massaggio – Vata: Musica · Pitta: Ordinata · Kapha: Comoda: non deve mai sentirsi abbandonato',
+            'Cosa si aspetta – Vata: Pace, serenità ed amicizia · Pitta: Pulizia e ordine · Kapha: Ordine e coccole',
+            'Impostazione massaggio – Vata: Lento e leggero · Pitta: Pressione media, mani non calde, rilassante · Kapha: Mano decisa, massaggio ritmato',
+            'Musicoterapia prediletta – Vata: New age, rumori della natura · Pitta: Musica altamente e completamente relax · Kapha: Gradisce anche qualcosa di più orecchiabile e ritmato'
+          ]
+        },
+        {
+          title: 'Le ricette',
+          subtitle: 'Insalata con carote e uvetta',
+          paragraphs: [
+            'Dose per 4-5 persone · Tempo di preparazione: 20 min.'
+          ],
+          list: [
+            '5-6 carote grandi',
+            '½ tazza di uvetta',
+            '½ tazza d’acqua bollente',
+            '2 cucchiai di aceto di mele',
+            '1 cucchiaio di aneto secco',
+            '¼ cucchiaio di sale',
+            '¼ di olio di oliva'
+          ]
+        },
+        {
+          subtitle: 'Curry di spinaci e patate',
+          paragraphs: [
+            'Dose per 4-6 persone · Tempo di preparazione: 30 min.'
+          ],
+          list: [
+            '3 patate medie',
+            'Spinaci freschi 750 g',
+            '1 ½ cucchiaio di ghee / olio di girasole',
+            '½ cucchiaino di semi di senape',
+            '1/8 di cucchiaino di assafetida',
+            '½ cucchiaino di curcuma',
+            '2 tazze d’acqua',
+            '1 cucchiaino di sale',
+            '2 cucchiaini di coriandolo in polvere',
+            '2 cucchiai di succo di limone',
+            '2 spicchi d’aglio fresco tritato (facoltativo)'
+          ]
+        },
+        {
+          subtitle: 'Zucca speziata e dal chana',
+          paragraphs: [
+            'Dose per 4-6 persone · Tempo di preparazione: 45 min o meno, + una notte di ammollo'
+          ],
+          list: [
+            '1 zucca grande',
+            '½ tazza di dal chana (lasciati a bagno 1 notte)',
+            '3 tazze d’acqua',
+            '1-2 cucchiai di ghee / olio di girasole',
+            '1 cucchiaino di semi di senape',
+            '1/8 di cucchiaino di assafetida',
+            '½ cucchiaino di curcuma',
+            '2-3 foglie di curry',
+            '¾ di cucchiaino di curry in polvere',
+            '1 cucchiaio di sale',
+            '1 cucchiaio di coriandolo in polvere',
+            '1 cucchiaio di zenzero fresco grattugiato',
+            '¼ di peperoncino verde piccante tritato (facoltativo)',
+            '1 spicchio di aglio tritato (facoltativo)'
+          ]
+        },
+        {
+          subtitle: 'Riso basmati all’indiana',
+          paragraphs: [
+            'Dose per 3-4 persone · Tempo di preparazione: 20 min.'
+          ],
+          list: [
+            '1 tazza di riso basmati',
+            '1 cucchiaio di ghee',
+            '½ cucchiaino di semi di senape',
+            '½ cucchiaino di semi di cumino',
+            '3 tazze d’acqua',
+            '1 cucchiaio di sale',
+            'Pepe nero macinato a piacere'
+          ]
+        },
+        {
+          subtitle: 'Torta di mele al forno',
+          list: [
+            'Mele',
+            'Uvetta',
+            'Cannella',
+            'Farina integrale / farro / kamut',
+            'Zucchero di canna'
+          ]
+        },
+        {
+          subtitle: 'Bevanda a scelta: succo di mele caldo',
+          paragraphs: [
+            'Dose per 4 persone · Tempo di preparazione: 20 min.'
+          ],
+          list: [
+            '1 litro di succo di mele',
+            '1 piccola arancia',
+            '1 bastoncino di cannella',
+            '1 chiodo di garofano',
+            '2 tazze d’acqua'
+          ]
+        },
+        {
+          subtitle: 'Tisana digestiva',
+          paragraphs: [
+            'Dose per 4 persone · Tempo di preparazione: 5 min.'
+          ],
+          list: [
+            '4 tazze d’acqua',
+            '2 cucchiaini di semi di coriandolo',
+            '2 cucchiaini di semi di finocchio',
+            '2 cucchiaini di semi di cumino'
+          ]
+        }
+      ],
+      contact: defaultContact,
+      gallery: [imgCucinaChapati, imgCucinaPiatto]
     }
   }
 ];

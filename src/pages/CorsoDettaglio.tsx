@@ -97,6 +97,14 @@ export const DettaglioView = ({ category, title, img, detail: d, backTo, backLab
             </section>
           ))}
 
+          {d.gallery && d.gallery.length > 0 && (
+            <section className="post-section">
+              {d.gallery.map((src, i) => (
+                <img key={i} src={src} alt={`${title} ${i + 1}`} className="post-featured-image" style={{ borderRadius: '14px', marginBottom: '1rem' }} />
+              ))}
+            </section>
+          )}
+
           {d.note && (
             <section className="post-section">
               <div className="cd-note">

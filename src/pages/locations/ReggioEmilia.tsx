@@ -134,6 +134,20 @@ const ReggioEmilia = () => {
               </thead>
               <tbody>
                 <tr style={{ backgroundColor: 'rgba(148, 58, 57, 0.08)' }}>
+                  <td colSpan={4} style={{ color: 'var(--primary)', fontSize: '1.1rem' }}><strong>PERCORSO 1° ANNO 2027 – PRANA x Milano and Reggio Emilia</strong><br/><span style={{ fontSize: '0.9rem', fontStyle: 'italic', color: 'var(--text-light)' }}>Nuovo percorso · Nuova classe da Febbraio 2027 – Calendario e Programma degli Incontri</span></td>
+                </tr>
+                <tr><td>06-07</td><td>FEB</td><td>2027</td><td>Introduzione Ayurveda – Snehana 1</td></tr>
+                <tr><td>20-21</td><td>MAR</td><td>2027</td><td>Dosha, Subdosha – Snehana 2</td></tr>
+                <tr><td>10-11</td><td>APR</td><td>2027</td><td>Agni, Ama – Snehana 3</td></tr>
+                <tr><td>01-02</td><td>MAG</td><td>2027</td><td>Prakriti test – Snehana completo</td></tr>
+                <tr><td>12-13</td><td>GIU</td><td>2027</td><td>Vata / Pitta / Kapha 1</td></tr>
+                <tr><td>10-11</td><td>LUG</td><td>2027</td><td>VPK finish</td></tr>
+                <tr><td>25-26</td><td>SET</td><td>2027</td><td>Autunno – Panchakarma</td></tr>
+                <tr><td>23-24</td><td>OTT</td><td>2027</td><td>Riflessologia 1</td></tr>
+                <tr><td>20-21</td><td>NOV</td><td>2027</td><td>Marma 1</td></tr>
+                <tr><td>04-05</td><td>DIC</td><td>2027</td><td>Marma 1 – Misure</td></tr>
+
+                <tr style={{ backgroundColor: 'rgba(148, 58, 57, 0.08)' }}>
                   <td colSpan={4} style={{ color: 'var(--primary)', fontSize: '1.1rem' }}><strong>PRIMO ANNO - ACCADEMIA AYURVEDA ARYAVEDA</strong></td>
                 </tr>
                 <tr><td>10-11</td><td>GEN</td><td>2026</td><td>Introduzione teoria Ayurveda. Sanscrito base per operatori. Snehana -1</td></tr>
