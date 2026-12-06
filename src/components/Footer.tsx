@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ShieldCheck, Heart, MapPin, Mail, Phone } from 'lucide-react';
 import { FaYoutube, FaInstagram, FaLinkedinIn, FaFacebookF } from 'react-icons/fa';
+import otterovaLogo from '../assets/otterova-logo.png';
 import './Footer.css';
 
 const Footer: React.FC = () => {
@@ -172,6 +173,19 @@ const Footer: React.FC = () => {
               Made with <Heart size={13} color="var(--primary)" fill="var(--primary)" /> for Arya Veda
             </span>
           </div>
+        </div>
+
+        {/* Developer Credit */}
+        <div className="footer-dev-credit">
+          <a
+            href="https://www.otterova.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Otterova"
+          >
+            <span>Developed by</span>
+            <img src={otterovaLogo} alt="Otterova" />
+          </a>
         </div>
       </div>
     </footer>
