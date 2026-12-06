@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ShieldCheck, Heart, MapPin, Mail, Phone } from 'lucide-react';
 import { FaYoutube, FaInstagram, FaLinkedinIn, FaFacebookF } from 'react-icons/fa';
-import otterovaLogo from '../assets/otterova-logo.png';
+import otterovaLogo from '../assets/otterova-logo-circle.png';
 import './Footer.css';
 
 const Footer: React.FC = () => {
@@ -24,6 +24,16 @@ const Footer: React.FC = () => {
             <p style={{ color: 'var(--secondary)', fontWeight: 600, fontSize: '0.82rem' }}>
               C.F. 94094800037
             </p>
+            <a
+              className="footer-dev-credit"
+              href="https://www.otterova.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Otterova"
+            >
+              <img src={otterovaLogo} alt="Otterova logo" />
+              <span>Developed by <strong>Otterova</strong></span>
+            </a>
           </div>
 
           {/* Col 2: Contatti Rapidi */}
@@ -175,18 +185,6 @@ const Footer: React.FC = () => {
           </div>
         </div>
 
-        {/* Developer Credit */}
-        <div className="footer-dev-credit">
-          <a
-            href="https://www.otterova.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            title="Otterova"
-          >
-            <span>Developed by</span>
-            <img src={otterovaLogo} alt="Otterova" />
-          </a>
-        </div>
       </div>
     </footer>
   );
